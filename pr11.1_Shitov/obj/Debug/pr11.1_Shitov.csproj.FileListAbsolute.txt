@@ -1,0 +1,21 @@
+C:\Users\305-1\Desktop\Shitov PR-21\pr11.1_Shitov\bin\Debug\pr11.1_Shitov.exe.config
+C:\Users\305-1\Desktop\Shitov PR-21\pr11.1_Shitov\bin\Debug\pr11.1_Shitov.exe
+C:\Users\305-1\Desktop\Shitov PR-21\pr11.1_Shitov\bin\Debug\pr11.1_Shitov.pdb
+C:\Users\305-1\Desktop\Shitov PR-21\pr11.1_Shitov\obj\Debug\pr11.1_Shitov.csproj.AssemblyReference.cache
+C:\Users\305-1\Desktop\Shitov PR-21\pr11.1_Shitov\obj\Debug\pr11._1_Shitov.Properties.Resources.resources
+C:\Users\305-1\Desktop\Shitov PR-21\pr11.1_Shitov\obj\Debug\pr11.1_Shitov.csproj.GenerateResource.cache
+C:\Users\305-1\Desktop\Shitov PR-21\pr11.1_Shitov\obj\Debug\pr11.1_Shitov.csproj.CoreCompileInputs.cache
+C:\Users\305-1\Desktop\Shitov PR-21\pr11.1_Shitov\obj\Debug\pr11.1_Shitov.exe
+C:\Users\305-1\Desktop\Shitov PR-21\pr11.1_Shitov\obj\Debug\pr11.1_Shitov.pdb
+C:\Users\305-1\Desktop\Shitov PR-21\pr11.1_Shitov\obj\Debug\pr11._1_Shitov.Student_work.resources
+C:\Users\shito\Desktop\РПМ\pr11.1_Shitov\bin\Debug\pr11.1_Shitov.exe.config
+C:\Users\shito\Desktop\РПМ\pr11.1_Shitov\bin\Debug\pr11.1_Shitov.exe
+C:\Users\shito\Desktop\РПМ\pr11.1_Shitov\bin\Debug\pr11.1_Shitov.pdb
+C:\Users\shito\Desktop\РПМ\pr11.1_Shitov\obj\Debug\pr11.1_Shitov.csproj.AssemblyReference.cache
+C:\Users\shito\Desktop\РПМ\pr11.1_Shitov\obj\Debug\pr11.1_Shitov.exe.config
+C:\Users\shito\Desktop\РПМ\pr11.1_Shitov\obj\Debug\pr11._1_Shitov.Student_work.resources
+C:\Users\shito\Desktop\РПМ\pr11.1_Shitov\obj\Debug\pr11._1_Shitov.Properties.Resources.resources
+C:\Users\shito\Desktop\РПМ\pr11.1_Shitov\obj\Debug\pr11.1_Shitov.csproj.GenerateResource.cache
+C:\Users\shito\Desktop\РПМ\pr11.1_Shitov\obj\Debug\pr11.1_Shitov.csproj.CoreCompileInputs.cache
+C:\Users\shito\Desktop\РПМ\pr11.1_Shitov\obj\Debug\pr11.1_Shitov.exe
+C:\Users\shito\Desktop\РПМ\pr11.1_Shitov\obj\Debug\pr11.1_Shitov.pdb
